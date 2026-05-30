@@ -13,6 +13,7 @@
 | Repository | FUTURE_PE_03 |
 | Task | AI SEO Blog and Content Cluster Generator |
 | Business | BrightSmile Dental Studio, Bengaluru |
+| CIN ID | FIT/MAY26/PE2660 |
 | Tools Used | ChatGPT / Claude / Gemini style prompts, Markdown, DOCX, GitHub |
 
 ## Project Overview
