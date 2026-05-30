@@ -1,0 +1,10 @@
+Keyword Intent Mapper
+=====================
+
+PROMPT
+------
+Map informational, local, commercial, and long-tail keywords for a dental clinic website.
+
+OUTPUT
+------
+Keywords are grouped by intent and funnel stage, such as 'teeth cleaning in Bengaluru' and 'how often should I get teeth cleaning.'

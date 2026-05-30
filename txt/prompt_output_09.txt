@@ -1,0 +1,10 @@
+Local SEO Prompt
+================
+
+PROMPT
+------
+Adapt the blog pack for local SEO without keyword stuffing or forced city mentions.
+
+OUTPUT
+------
+Bengaluru appears naturally in clinic choice, service availability, and consultation CTA sections.

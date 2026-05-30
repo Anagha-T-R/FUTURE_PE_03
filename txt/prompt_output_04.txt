@@ -1,0 +1,10 @@
+Blog Outline Generator
+======================
+
+PROMPT
+------
+Write an H1-H3 SEO outline for 'How Often Should You Get Teeth Cleaning?' with FAQs and CTA.
+
+OUTPUT
+------
+The outline includes cleaning frequency, warning signs, what happens during cleaning, local clinic selection, FAQs, and booking CTA.

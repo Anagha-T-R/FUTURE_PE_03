@@ -1,0 +1,10 @@
+Internal Linking Prompt
+=======================
+
+PROMPT
+------
+Recommend internal links between blogs and service pages with clear anchor text.
+
+OUTPUT
+------
+Links connect blog content to teeth cleaning, preventive dentistry, dental checkup, clear aligners, and emergency care pages.

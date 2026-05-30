@@ -1,0 +1,10 @@
+Long-Form Blog Prompt
+=====================
+
+PROMPT
+------
+Write a helpful long-form blog from the outline using natural keywords and local relevance.
+
+OUTPUT
+------
+The blog explains six-month cleaning guidance, signs not to delay, appointment steps, and local Bengaluru clinic selection.

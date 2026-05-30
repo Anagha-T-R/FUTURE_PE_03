@@ -1,0 +1,10 @@
+SEO Business Brief
+==================
+
+PROMPT
+------
+Create an SEO brief for BrightSmile Dental Studio in Bengaluru covering services, audience, local SEO opportunities, and pillar topic.
+
+OUTPUT
+------
+The brief prioritizes preventive dental care, teeth cleaning, clear aligners, emergency care, and local Bengaluru search visibility.

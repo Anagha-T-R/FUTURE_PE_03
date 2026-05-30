@@ -1,0 +1,10 @@
+FAQ Prompt
+==========
+
+PROMPT
+------
+Create patient-friendly FAQs that avoid medical overclaims and encourage dental consultation.
+
+OUTPUT
+------
+FAQs cover pain, enamel safety, and appointment length in simple language.

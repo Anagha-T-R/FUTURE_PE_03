@@ -1,0 +1,10 @@
+Quality Audit Prompt
+====================
+
+PROMPT
+------
+Audit the SEO pack for helpfulness, readability, intent alignment, and conversion clarity.
+
+OUTPUT
+------
+The audit confirms natural keyword use, patient-friendly language, internal links, and a clear booking CTA.

@@ -1,0 +1,11 @@
+Keyword Intent Map
+------------------
+A structured map of local, informational, and commercial keywords for dental website content.
+
+Content Cluster
+---------------
+A pillar topic with supporting blogs and internal linking strategy.
+
+SEO Blog Draft
+--------------
+A complete long-form blog post with title, meta description, headings, FAQs, and CTA.

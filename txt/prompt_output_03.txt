@@ -1,0 +1,10 @@
+Content Cluster Prompt
+======================
+
+PROMPT
+------
+Create a pillar topic and supporting blog topics with target keywords, intent, internal links, and anchor text.
+
+OUTPUT
+------
+The pillar topic is a complete guide to preventive dental care in Bengaluru with eight supporting blog topics.

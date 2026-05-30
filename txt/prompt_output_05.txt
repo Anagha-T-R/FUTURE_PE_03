@@ -1,0 +1,10 @@
+Meta Data Prompt
+================
+
+PROMPT
+------
+Generate an SEO title, meta description under 160 characters, and URL slug for the blog.
+
+OUTPUT
+------
+The title is 'How Often Should You Get Teeth Cleaning? A Bengaluru Dentist Explains' with a concise booking-focused meta description.
